@@ -1,0 +1,20 @@
+# CODEOWNERS
+* @RasimAghayev
+
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+LICENSE @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+package.json @RasimAghayev
+
+/.github/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
+/.gitignore @RasimAghayev
+
+/src/ @RasimAghayev
+
+/.github/workflows/ @RasimAghayev
